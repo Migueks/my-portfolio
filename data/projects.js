@@ -43,7 +43,25 @@ export const projects = [
     link: "https://github.com/Migueks/backend-completo.git",
   },
   {
-    title: "Proyecto 6 - Próximamente...",
+    title: "Proyecto 6 - Foodiet",
+    description:
+      "Aplicación web de recetas construida con React + Vite. Permite explorar recetas por categoría, buscar, ver el detalle de cada receta, guardar favoritos y contactar mediante un formulario validado.",
+    image: "../img/foodiet.png",
+    tech: ["ReactJS", "CSS3", "HTML5"],
+    github: "https://github.com/Migueks/react-mealdb",
+    link: "https://react-mealdb-api-proyecto.netlify.app/",
+  },
+  {
+    title: "Proyecto 7 - Trabajo Final de Grado",
+    description:
+      "Proyecto fin de grado que auna todos los aprendizajes y conocimientos adquiridos durante el grado supeiror",
+    image: "../img/vulntrack.png",
+    tech: ["React", "NodeJS", "MongoDB", "JavaScript"],
+    github: "https://github.com/Migueks/vulntrack-web",
+    link: "https://vulntrack-web.netlify.app/",
+  },
+  {
+    title: "Proyecto 8 - Próximamente...",
     description: "Proyecto en construcción",
     image: "../img/comingsoon.jpg",
     tech: ["React", "HTML5", "CSS3", "JavaScript"],

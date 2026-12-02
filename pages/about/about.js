@@ -9,9 +9,13 @@ export const About = () => {
   <h1 class = "hashtag"> Sobre mí</h1>
   <div class="presentation">
     <div class="paragraph-separation">
-      <p> Me llamo Miguel López-Herrero. Tengo 23 años y vivo en Málaga, España. En 2023, tomé la decisión de cambiar de profesión para dedicarme al mundo de la programación. Desde entonces, estoy totalmente comprometido en mi camino para ejercer como desarrollador web full stack.</p>
-      <p> Los lenguajes que más domino son JavaScript, HTML5 y CSS3 aunque también he trabajado con React, Node y MongoDB. En este tiempo he podido aplicar mis conocimientos en proyectos personales y grupales, los cuales me han permitido mejorar mis habilidades técnicas y aprender a trabajar en equipo.</p>
-      <p> Soy una persona curiosa y me encanta estar constantemente aprendiendo. Me apasiona asuminr nuevos retos y crecer  tanto a nivel profesional como personal. </p>   
+      <p>
+        Soy Miguel López-Herrero y vivo en Málaga, España. En 2023 decidí dar un giro a mi trayectoria profesional y adentrarme en el mundo de la tecnología, comenzando mi formación como desarrollador web Full Stack. Durante este camino, descubrí mi interés por la seguridad informática, lo que me llevó a orientar mi futuro profesional hacia la ciberseguridad.</br></br>
+  
+        Actualmente, estoy cursando una especialización en Ciberseguridad, ampliando mis conocimientos en seguridad de sistemas y redes, gestión de vulnerabilidades, análisis de riesgos y respuesta ante incidentes. Mi formación en desarrollo de software, junto con mis certificaciones oficiales de Microsoft y Linux Professional Institute, me permite abordar la seguridad desde una perspectiva técnica más amplia.</br></br>
+
+        Me considero una persona curiosa, analítica y resolutiva, comprometida con el aprendizaje continuo. Disfruto investigando, explorando nuevas tecnologías y aplicando mis conocimientos en proyectos prácticos. Mi objetivo es seguir creciendo como profesional de la ciberseguridad, afrontar nuevos retos y contribuir a la construcción de entornos digitales más seguros.
+      <p>   
     </div>
     <img src="/img/Foto-cara.jpg" alt="Foto de perfil" />
   </div>
@@ -106,11 +110,11 @@ export const About = () => {
     <p class="downBar"></p>
   </div>
   <section class="hobbies-section">
-    <p>En mi tiempo libre disfruto <strong>desarrollando</strong> nuevos proyectos, como este sitio web, con el objetivo de seguir ampliando mis conocimientos y potenciar mi creatividad.</p>
-    <p>Uno de mis mayores aficiones es el fitness. Empecé a ir al gimnasio en 2020 y, desde entonces, me comprometí a transformar mi físico. Este estilo de vida me ha ayudado a gestionar el estrés y a mantener una vida sana y equilibrada.</p>
-    <p>Me gusta <strong>leer </strong> a diario, antes de dormir, sobre actualidad, finanzas o crecimiento personal.</p>
-    <p>Me apasiona viajar y descubrir nuevas culturas. Intento viajar dos veces al año y pasar varias semanas explorando diferentes culturas. ¡Salir de mi zona de confort me mantiene vivo!</p>
-    <p>Por último y no menos importante, la curiosidad me llevó a conocer Bitcoin y ahora soy un apasionado del mundo <strong>Blockchain</strong>.</p>
+    <p>En mi tiempo libre disfruto desarrollando proyectos personales, explorando nuevas tecnologías y poniendo en práctica mis conocimientos sobre programación y ciberseguridad.</p>
+    <p>Una de mis mayores aficiones es el fitness. Desde 2020, el entrenamiento forma parte de mi rutina y me ha enseñado el valor de la disciplina, la constancia y la superación personal, valores que también aplico en mi vida profesional.</p>
+    <p>También disfruto de la <strong>lectura </strong>, especialmente sobre tecnología, actualidad, finanzas y crecimiento personal. Me gusta aprender y descubrir nuevas perspectivas.</p>
+    <p>Otra de mis grandes pasiones es <strong>viajar </strong>, conocer diferentes culturas y vivir nuevas experiencias. Considero que salir de mi zona de confort es una de las mejores formas de seguir creciendo.</p>
+    <p>Por último, tengo un especial interés por Bitcoin y la tecnología <strong>Blockchain </strong>, su funcionamiento, su seguridad y su potencial para transformar el futuro digital.</p>
   </section>
   </section>
   `;
