@@ -90,6 +90,44 @@ export const About = () => {
     </li>
   </ul>
   <div class="container-title">
+  <h2 class="downBar hashtag">Certificaciones</h2>
+  <p class="downBar"></p>
+</div>
+
+<section class="certifications">
+
+  <article class="certification-card">
+    <span class="certification-issuer">Microsoft</span>
+    <h3>Azure Fundamentals</h3>
+    <p>Microsoft Certified · AZ-900</p>
+    <span class="certification-year">2026</span>
+  </article>
+
+  <article class="certification-card">
+    <span class="certification-issuer">Linux Professional Institute</span>
+    <h3>Linux Essentials</h3>
+    <p>LPI · 010-160</p>
+    <span class="certification-year">2025</span>
+  </article>
+
+  <article class="certification-card">
+    <span class="certification-issuer">Linux Professional Institute</span>
+    <h3>Web Development Essentials</h3>
+    <p>LPI · 030-100</p>
+    <span class="certification-year">2025</span>
+  </article>
+
+</section>
+
+    <a
+      class="certifications-link"
+      href="https://www.credly.com/users/miguel-lopez-herrero-lopez"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Ver mis credenciales en Credly →
+    </a>
+  <div class="container-title">
     <h2 class="downBar hashtag"> Idiomas </h2>
     <p class="downBar"></p>
   </div>
